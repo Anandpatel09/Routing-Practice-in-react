@@ -1,0 +1,13 @@
+import React from 'react'
+
+const About = () => {
+  return (
+    <div>
+        About  nvsdkjv sdjsdvn Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores dolores deserunt dicta quidem quasi, dolor cum necessitatibus porro exercitationem error aliquid perspiciatis facilis veniam vel culpa rem provident eos labore.lorem50 
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic asperiores laboriosam veritatis aut non explicabo? Porro possimus, dolor, commodi sapiente recusandae quo illum hic voluptatibus saepe culpa vitae, mollitia laboriosam quasi quod necessitatibus atque molestias alias distinctio accusantium. Veniam, quasi id corrupti rerum repellat nesciunt ad consectetur vel asperiores illo totam illum ea aspernatur! Molestiae incidunt esse iusto, error possimus consectetur dolore voluptate nobis excepturi qui animi officiis rem sit quaerat eligendi quidem nostrum, aliquid assumenda veritatis expedita. Repellat neque accusantium ratione dicta eum, id repudiandae, minima dolor vitae voluptatum animi unde, ex cupiditate quisquam odio. Obcaecati architecto porro ad dignissimos nostrum debitis repellat aliquam alias tempora quidem earum tenetur, ab, eligendi ratione. Reprehenderit, totam dolores dolor est asperiores amet quam libero cumque veniam aliquid sapiente? Similique, deleniti, sit provident quasi optio molestias magnam autem incidunt numquam laborum totam facere natus laboriosam veritatis ad dolores. Rem, beatae! Minima ullam consequuntur repellendus a suscipit ipsa possimus iusto rerum culpa ea fugiat eum, vel quibusdam, iure eaque nemo dolores quam? Sint impedit ab officiis facere esse aliquam praesentium optio rem cumque facilis, nesciunt odit delectus, minus quae consequatur obcaecati necessitatibus eum totam debitis labore eveniet dolorem ipsa laboriosam est! Asperiores, iusto facilis reiciendis excepturi explicabo, officiis tempore harum rem porro dicta rerum autem atque dolorem quasi est voluptates assumenda tempora a? Earum cumque eveniet autem molestias! Facere quis quo doloribus repellat cumque perspiciatis exercitationem molestiae fuga similique. Ut ab a quia quod praesentium esse voluptatum tempore vel ullam, in, nobis quidem debitis cumque soluta est quibusdam voluptatibus deserunt assumenda perspiciatis rerum fugiat eius aspernatur illo. Excepturi veniam minus temporibus minima officiis rerum modi cupiditate architecto, vitae voluptates? Voluptatibus dolor eius impedit tenetur ipsam deserunt quibusdam sit. Illum quis, temporibus velit ipsum esse voluptates maxime atque, ea aut libero non nesciunt culpa illo.
+
+    </div>
+  )
+}
+
+export default About

@@ -1,0 +1,103 @@
+/* 🌟 Reset some default browser styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🌟 Body styling */
+body {
+  background: linear-gradient(135deg, #a2c2e8, #d0e6f7);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🌟 Navbar */
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #0077b6, #0096c7);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.navbar h2 {
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+/* Links */
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background: #90e0ef;
+  color: #023e8a;
+}
+
+/* 🌟 Page content */
+.page {
+  padding: 50px 20px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.page h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #0077b6;
+}
+
+.page p {
+  font-size: 18px;
+  color: #444;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+/* 🌟 Smooth fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🌟 Footer */
+html, body, #root {
+  height: 100%;
+}
+
+.page-content {
+  min-height: calc(100vh - 120px); /* adjust for footer height */
+}
+
+.footer {
+  background: linear-gradient(90deg, #333, #444);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.1);
+}
+
